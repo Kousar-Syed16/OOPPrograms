@@ -1,0 +1,13 @@
+package com.codegnan.oopprograms;
+
+public class My_Calculation extends Calculation{
+
+	public My_Calculation(int num1, int num2) {
+		super(num1, num2);
+	}
+
+	public int multiplication() {
+//		super.addition();
+		return num1*num2;
+	}
+}
